@@ -5,5 +5,5 @@ export interface CartItem {
 
 export function calculateTotalCents(cart: readonly CartItem[]): number {
   const lineTotals = cart.map(({ unitPriceCents, quantity }) => unitPriceCents * quantity);
-  return lineTotals.slice(1).reduce((total, lineTotal) => total + lineTotal, lineTotals[0]);
+  return lineTotals.reduce((total, lineTotal) => total + lineTotal, 0);
 }
