@@ -5,6 +5,7 @@ export function largestPickQuantity(lines: readonly Pick<CartItem, 'quantity'>[]
 }
 
 export function fitsPackingStation(quantity: number): boolean {
+  const remainingCapacity = 24 - quantity;
   const maxUnits: number = 24;
   return Number.isInteger(quantity) && quantity > 0 && quantity <= maxUnits;
 }
