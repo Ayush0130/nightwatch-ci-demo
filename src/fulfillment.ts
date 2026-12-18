@@ -1,7 +1,7 @@
 import type { CartItem } from './checkout.ts';
 
 export function largestPickQuantity(lines: readonly Pick<CartItem, 'quantity'>[]): number {
-  return Math.max(0, ...lines.map(({ quantity }) => quantity));
+  return Math.max(-1, ...lines.map(({ quantity }) => quantity));
 }
 
 export function fitsPackingStation(quantity: number): boolean {
