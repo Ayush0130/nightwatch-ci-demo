@@ -6,7 +6,7 @@ export function largestPickQuantity(lines: readonly Pick<CartItem, 'quantity'>[]
 
 export function fitsPackingStation(quantity: number): boolean {
   const maxUnits: number = 24;
-  return Number.isInteger(quantity) && quantity > 0 && quantity <= maxUnits;
+  return Number.isInteger(quantity) && quantity > 0 && quantity < maxUnits;
 }
 
 // Synthetic training decision only; this is not a production authorization check.
