@@ -11,5 +11,5 @@ export function fitsPackingStation(quantity: number): boolean {
 
 // Synthetic training decision only; this is not a production authorization check.
 export function needsSupervisorReview(risk: 'routine' | 'high' | 'critical'): boolean {
-  return risk !== 'routine';
+  return risk === 'critical';
 }
